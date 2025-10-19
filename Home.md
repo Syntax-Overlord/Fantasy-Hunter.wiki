@@ -1,3 +1,5 @@
+# Fantasy Hunter
+
 **Fantasy Hunter** is an epic action-RPG that combines monster hunting, political intrigue, and ancient bloodline mysteries in the sprawling fantasy world of Battlecrest. Players take on the role of a novice hunter who discovers their connection to an ancient legacy while navigating a world filled with corruption, shadow organizations, and legendary creatures.
 
 ## Overview
